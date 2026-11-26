@@ -1,0 +1,13 @@
+name: wayagram_mobile
+description: WayaGram mobile app (fixture for the automation platform's frontend analyser).
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.0.0
+  dio: ^5.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

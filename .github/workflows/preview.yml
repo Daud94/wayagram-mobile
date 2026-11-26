@@ -1,0 +1,12 @@
+# Placeholder created by scripts/setup-github.mjs so WayaGram Automation can dispatch it.
+# It succeeds without deploying anything. Replace the step with your real preview when this repo is deployed.
+name: preview
+on:
+  workflow_dispatch:
+    inputs:
+      change: { required: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "preview requested with ${{ toJson(github.event.inputs) }} (placeholder, nothing deployed)"
